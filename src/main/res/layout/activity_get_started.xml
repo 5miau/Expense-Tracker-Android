@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/ivIllustration"
+        android:layout_width="match_parent"
+        android:layout_height="320dp"
+        android:src="@drawable/get_"
+        android:scaleType="fitCenter"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Smart Money\nTracking"
+        android:textColor="#122959"
+        android:textSize="36sp"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:gravity="start"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gain control with easy expense\ntracking and smart insights."
+        android:textColor="#5E6272"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif"
+        android:gravity="start"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_rounded"
+        android:text="Get started"
+        android:textAllCaps="false"
+        android:textColor="#F8F6F6"
+        android:textSize="20sp"
+        android:fontFamily="serif"
+        android:layout_marginHorizontal="40dp" />
+
+</LinearLayout>

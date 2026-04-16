@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FDFDFD"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Transaction"
+        android:textColor="#1A2640"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Amount (SAR)"
+        android:textColor="#1A2640"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+    <EditText
+        android:id="@+id/etAmount"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:hint="0.00"
+        android:inputType="numberDecimal"
+        android:background="@drawable/input_field_bg"
+        android:paddingHorizontal="20dp"
+        android:textSize="22sp"
+        android:textColor="#1A2640"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Transaction Type"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+    <RadioGroup
+        android:id="@+id/rgType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+        <RadioButton android:id="@+id/rbExpense" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Expense" android:checked="true" android:buttonTint="#F44336"/>
+        <RadioButton android:id="@+id/rbIncome" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Income" android:buttonTint="#4CAF50"/>
+    </RadioGroup>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+    <EditText
+        android:id="@+id/etCategory"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="e.g. Food, Shopping, Salary"
+        android:background="@drawable/input_field_bg"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+    <EditText
+        android:id="@+id/etDate"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Select Date"
+        android:focusable="false"
+        android:background="@drawable/input_field_bg"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnSaveExpense"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Save Transaction"
+        android:textAllCaps="false"
+        android:backgroundTint="#1A2640"
+        android:textColor="#FDFAFA"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="15dp"/>
+
+</LinearLayout>
